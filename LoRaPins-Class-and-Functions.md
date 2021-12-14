@@ -4,7 +4,7 @@
 
 Parameters: String Node
 
-Atributes: 
+**Atributes:** 
 `self` - currently LoRaPins only has one class attribute `self` which takes the name of the node as a string. (Future version of this parameter will include a .json file with the architecture of the entire mesh network and assign the `self` attribute to the local node)
 
 ## Functions
