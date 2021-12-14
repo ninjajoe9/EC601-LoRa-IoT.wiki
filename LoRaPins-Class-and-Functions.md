@@ -9,14 +9,14 @@ Atributes:
 
 ## Functions
 
-###recievePin() 
+### recievePin() 
 - receives broadcasts from other nodes and updates the broadcasted value of a pin.
 
 **Parameters:** None
 
 **Returns:** `int value` - from a formatted string with the updated value of a pin as sent from another node 
 
-###sendPins() 
+### sendPins() 
 - takes the value of a pin and formats it into a string to broadcast to other nodes.
 
 **Parameters:** `int Pin`, `int pinVal`
